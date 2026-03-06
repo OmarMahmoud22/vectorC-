@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Emploee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|solutionrelative:task2\\Emploee.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\task2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|solutionrelative:task2\\task2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Intern.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|solutionrelative:task2\\Intern.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Emploee.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|solutionrelative:task2\\Emploee.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Deveolper.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|solutionrelative:task2\\Deveolper.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Manger.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|solutionrelative:task2\\Manger.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Intern.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|solutionrelative:task2\\Intern.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Deveolper.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{142549F6-B698-4CE6-A37D-F73098D82F91}|task2\\task2.vcxproj|solutionrelative:task2\\Deveolper.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Deveolper.cpp",
+              "DocumentMoniker": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Deveolper.cpp",
+              "RelativeDocumentMoniker": "task2\\Deveolper.cpp",
+              "ToolTip": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Deveolper.cpp",
+              "RelativeToolTip": "task2\\Deveolper.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T17:59:01.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Emploee.cpp",
+              "DocumentMoniker": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Emploee.cpp",
+              "RelativeDocumentMoniker": "task2\\Emploee.cpp",
+              "ToolTip": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Emploee.cpp",
+              "RelativeToolTip": "task2\\Emploee.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T18:24:28.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Intern.cpp",
+              "DocumentMoniker": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Intern.cpp",
+              "RelativeDocumentMoniker": "task2\\Intern.cpp",
+              "ToolTip": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Intern.cpp",
+              "RelativeToolTip": "task2\\Intern.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T18:26:12.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "task2.cpp",
+              "DocumentMoniker": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\task2.cpp",
+              "RelativeDocumentMoniker": "task2\\task2.cpp",
+              "ToolTip": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\task2.cpp",
+              "RelativeToolTip": "task2\\task2.cpp",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAwwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T17:42:05.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Emploee.h",
+              "DocumentMoniker": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Emploee.h",
+              "RelativeDocumentMoniker": "task2\\Emploee.h",
+              "ToolTip": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Emploee.h",
+              "RelativeToolTip": "task2\\Emploee.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T17:42:26.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Manger.h",
+              "DocumentMoniker": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Manger.h",
+              "RelativeDocumentMoniker": "task2\\Manger.h",
+              "ToolTip": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Manger.h",
+              "RelativeToolTip": "task2\\Manger.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T17:42:56.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Intern.h",
+              "DocumentMoniker": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Intern.h",
+              "RelativeDocumentMoniker": "task2\\Intern.h",
+              "ToolTip": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Intern.h",
+              "RelativeToolTip": "task2\\Intern.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T17:43:14.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Deveolper.h",
+              "DocumentMoniker": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Deveolper.h",
+              "RelativeDocumentMoniker": "task2\\Deveolper.h",
+              "ToolTip": "D:\\Matrial\\foundamental\\sheet_solving\\sheet11\\task2\\task2\\Deveolper.h",
+              "RelativeToolTip": "task2\\Deveolper.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-06T17:42:45.128Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
